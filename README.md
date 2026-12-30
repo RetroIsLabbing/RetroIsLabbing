@@ -26,4 +26,4 @@ Also on the bench: [Labs-with-EVE-NG](https://github.com/RetroIsLabbing/Labs-wit
 
 ## Credentials
 
-<a href="https://github.com/RetroIsLabbing/Certifications"><img src="assets/credentials.svg" width="100%" alt="National finalist, Huawei ICT Competition, networking track. Cisco Junior Cybersecurity Analyst, HCIA-Datacom, HCIA-WLAN, CCSK v4.1, ALX Professional Foundations."></a>
+<a href="https://github.com/RetroIsLabbing/Certifications"><img src="assets/credentials.svg" width="100%" alt="National finalist, Huawei ICT Competition, networking track. Overall best student and President's Award for Excellence, Imperial College of Mines and Safety. Advanced Diploma in OSH. Cisco Junior Cybersecurity Analyst, HCIA-Datacom, HCIA-WLAN, CCSK v4.1, ALX Professional Foundations."></a>
