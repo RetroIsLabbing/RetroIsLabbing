@@ -17,7 +17,7 @@ I'm a Computer Engineering graduate from UENR. I've done IT support in a hospita
   <a href="https://github.com/RetroIsLabbing/CompTIA-Network-Labs"><img src="assets/comptia-network-labs.svg" width="49%" alt="CompTIA Network+ Labs in Packet Tracer"></a>
   <a href="https://github.com/RetroIsLabbing/Dynamic-Bandwidth-Scheduling-for-WCDMA-Uplink-Transmission"><img src="assets/bandwidth-scheduling.svg" width="49%" alt="Dynamic bandwidth scheduling for WCDMA uplink, in MATLAB"></a>
   <a href="https://github.com/RetroIsLabbing/Hardware/tree/main/GPS%20based%20tracking%20system"><img src="assets/gps-tracker.svg" width="49%" alt="GPS tracker built with Arduino, NEO-6M and SIM800L"></a>
-  <a href="https://github.com/RetroIsLabbing/ESP32-Projects"><img src="assets/esp32-projects.svg" width="49%" alt="ESP32 projects, starting with a blinking LED"></a>
+  <a href="https://github.com/RetroIsLabbing/ESP32-Projects/tree/main/WiFi%20Scanner"><img src="assets/wifi-scanner.svg" width="49%" alt="Wi-Fi Scanner: a pocket ESP32 and OLED tool that ranks nearby 2.4 GHz networks by signal, channel and security"></a>
   <a href="https://github.com/RetroIsLabbing/Fix-Blog"><img src="assets/fix-blog.svg" width="49%" alt="Fix-Blog: real laptop repairs written up"></a>
   <a href="https://github.com/RetroIsLabbing/Retro-Lab"><img src="assets/retro-lab-ospf.svg" width="49%" alt="OSPF single-area lab walkthrough, PDF"></a>
 </p>
